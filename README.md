@@ -2,7 +2,7 @@
 
 Analysis code and derived tables for a critical review of copper-ionophore selectivity in cancer.
 
-**Manuscript:** *Copper ionophores in cancer therapy: efficacy claims without a selectivity baseline*
+**Manuscript:** *Copper ionophores in cancer therapy: potency measured without copper cannot support a selectivity claim*
 (Chao Zhang, First Hospital of Jilin University; ORCID 0009-0000-6639-8638)
 
 ## What this repository contains
