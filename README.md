@@ -62,3 +62,7 @@ Derived tables in `data/`: CC BY 4.0.
 
 If you use these scripts or tables, please cite the manuscript (reference to be added on publication) and this
 archive.
+
+## Literature audit (reproduced)
+
+`data/elesclomol_audit_records.csv` lists every PubMed record retrieved for elesclomol or STA-4783 to 17 November 2026 (386 records), with the exclusion reason for records outside the primary anticancer cohort and, for the 25 records that mention a non-malignant cell type, the cell type named and the role assigned. `code/audit_elesclomol_cohort.py` reproduces the cohort counts from that file: 386 records, 358 after removal of reviews, errata and comments, 288 primary anticancer studies, 25 mentioning a non-malignant cell, 1 cytotoxicity comparator, 0 with a paired normal-versus-tumour IC50.
